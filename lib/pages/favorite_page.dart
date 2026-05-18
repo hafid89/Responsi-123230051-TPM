@@ -30,7 +30,6 @@ class _FavoritePageState extends State<FavoritePage> {
         _favoriteIds = favoriteIds;
       });
 
-      // Fetch details for each favorite
       for (final mealId in favoriteIds) {
         if (!_mealDetailsCache.containsKey(mealId)) {
           try {

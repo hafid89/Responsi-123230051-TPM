@@ -16,7 +16,7 @@ class ApiService {
       if (response.statusCode == 200) {
         final json = jsonDecode(response.body);
         final List<dynamic> mealsList = json['meals'] ?? [];
-        // Convert to Meal and enrich with area from detail endpoint
+
         final List<Meal> meals = [];
         for (final m in mealsList) {
           final Meal basic = Meal.fromJson(m);
@@ -43,7 +43,7 @@ class ApiService {
     }
   }
 
-  // Fetch meal details by ID
+  // meal details berdasarkan ID
   static Future<MealDetail> getMealDetail(String mealId) async {
     try {
       final response = await http.get(

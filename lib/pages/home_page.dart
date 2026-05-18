@@ -69,7 +69,9 @@ class _HomePageState extends State<HomePage> {
             icon: Icon(Icons.restaurant_menu),
             label: 'Daftar Makanan',
           ),
-          BottomNavigationBarItem(icon: Icon(Icons.favorite), label: 'Favorit'),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.favorite), 
+            label: 'Favorit'),
         ],
       ),
     );
